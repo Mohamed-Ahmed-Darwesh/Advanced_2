@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shahbnder\\source\\repos\\AdvancedC#_Asignment_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0735823E-9BE1-480B-B23E-8DD1427213C9}|AdvancedC#_Asignment_2\\AdvancedC#_Asignment_2.csproj|c:\\users\\shahbnder\\source\\repos\\advancedc#_asignment_2\\advancedc#_asignment_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0735823E-9BE1-480B-B23E-8DD1427213C9}|AdvancedC#_Asignment_2\\AdvancedC#_Asignment_2.csproj|solutionrelative:advancedc#_asignment_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shahbnder\\source\\repos\\AdvancedC#_Asignment_2\\AdvancedC#_Asignment_2\\Program.cs",
+              "RelativeDocumentMoniker": "AdvancedC#_Asignment_2\\Program.cs",
+              "ToolTip": "C:\\Users\\shahbnder\\source\\repos\\AdvancedC#_Asignment_2\\AdvancedC#_Asignment_2\\Program.cs",
+              "RelativeToolTip": "AdvancedC#_Asignment_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:26:13.599Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
